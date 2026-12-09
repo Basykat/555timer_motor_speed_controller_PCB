@@ -1,0 +1,22 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: MotorController.PcbDoc   10/12/2026  8:13:04 AM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : MotorController.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.71mm (28mil)                                            Round             2         PTH        2.54mm (0.10inch)
+T2      0.75mm (30mil)                                            Round             4         PTH        26.48mm (1.04inch)
+T3      0.8mm (31mil)                                             Round             6         PTH        36.32mm (1.43inch)
+T4      0.81mm (32mil)                                            Round             2         PTH        2.54mm (0.10inch)
+T5      1mm (39mil)                                               Round             3         PTH        5.00mm (0.20inch)
+T6      1.05mm (41mil)                                            Round             2         PTH        14.10mm (0.56inch)
+T7      1.2mm (47mil)                                             Round             4         PTH        60.60mm (2.39inch)
+T8      1.37mm (54mil)                                            Round             3         PTH        5.07mm (0.20inch)
+T9      1.4mm (55mil)                                             Round             3         PTH        10.00mm (0.39inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              29
+
+Total Processing Time (hh:mm:ss) : 00:00:00
